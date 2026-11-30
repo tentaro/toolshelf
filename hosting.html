@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>個人開発向けレンタルサーバー比較 — 棚札</title>
+  <meta name="description" content="Xserver・ConoHa・さくらを、個人開発のデプロイとコスト視点で比較。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="wrap site-header">
+    <a class="brand" href="./">棚札</a>
+    <nav class="nav">
+      <a href="./hosting.html">サーバー</a>
+      <a href="./schools.html">スクール</a>
+    </nav>
+  </header>
+
+  <main class="wrap article">
+    <div class="kicker">HOSTING · 2026-11</div>
+    <h1>個人開発向けレンタルサーバー比較</h1>
+    <p class="dek">「安い順」ではなく、WordPress・静的サイト・小さなAPIを置くときの選び方です。リンクにはアフィリエイトを含みます。</p>
+
+    <div class="prose">
+      <h2>先に結論</h2>
+      <ul>
+        <li><strong>迷ったら Xserver</strong> — 情報が多く、WordPress運用の事故が少ない</li>
+        <li><strong>VPSで触りたいなら ConoHa</strong> — 時間課金・スタートの速さ向き</li>
+        <li><strong>枯れた安定感なら さくら</strong> — 長く置く用途と相性が良い</li>
+      </ul>
+
+      <h2>比較表（目安）</h2>
+      <table class="compare">
+        <thead>
+          <tr>
+            <th>サービス</th>
+            <th>向いている人</th>
+            <th>向いていない人</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Xserver</td>
+            <td>WP中心、ドキュメント重視</td>
+            <td>サーバを全部自分で組みたい</td>
+          </tr>
+          <tr>
+            <td>ConoHa</td>
+            <td>VPS / 短期間の検証</td>
+            <td>完全放置の共用ホスティングだけ欲しい</td>
+          </tr>
+          <tr>
+            <td>さくら</td>
+            <td>長期・安定運用</td>
+            <td>最新UIやキャンペーン重視</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>料金は改定が早いので、ここでは金額を固定表記しません。申込直前に公式の料金表を見てください。</p>
+    </div>
+
+    <section class="pick">
+      <h3>Xserver</h3>
+      <p>個人のポートフォリオやブログ、小規模サービスサイトを「まず置く」用途で無難です。困ったときの検索ヒット数も多い。</p>
+      <div class="aff-slot" data-aff="xserver" data-label="Xserver公式へ"></div>
+    </section>
+
+    <section class="pick">
+      <h3>ConoHa</h3>
+      <p>VPSで検証環境をすぐ上げたいとき向き。使い終わったら落とせる運用と相性が良いです。</p>
+      <div class="aff-slot" data-aff="conoha" data-label="ConoHa公式へ"></div>
+    </section>
+
+    <section class="pick">
+      <h3>さくらインターネット</h3>
+      <p>長く置く前提のサイトや、枯れた選択肢が欲しいときに検討候補になります。</p>
+      <div class="aff-slot" data-aff="sakura" data-label="さくら公式へ"></div>
+    </section>
+
+    <p class="disclosure">アフィリエイト広告を利用しています。掲載内容は執筆時点の一般的な用途整理であり、各社の最新仕様・料金は公式サイトで確認してください。</p>
+  </main>
+
+  <footer class="wrap site-footer"><a href="./">← 棚札トップ</a></footer>
+  <script src="./affiliates.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
